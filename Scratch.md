@@ -6,3 +6,6 @@ Successful test with celery
 
 ![image](https://user-images.githubusercontent.com/46699116/79945463-a7f7a280-8422-11ea-8388-15b4ae938b79.png)
 
+Got a successful recycle within a couple hours of starting it after getting everything working
+
+![image](https://user-images.githubusercontent.com/46699116/79949707-ce214080-842a-11ea-8269-15f8cc1c62e6.png)
