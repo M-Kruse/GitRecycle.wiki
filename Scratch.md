@@ -4,4 +4,5 @@ I caught one repo that went to private quickly, but it didn't get cloned because
 
 Successful test with celery
 
-![image](https://user-images.githubusercontent.com/46699116/79945345-68c95180-8422-11ea-9e60-f476edd53e1b.png)
+![image](https://user-images.githubusercontent.com/46699116/79945463-a7f7a280-8422-11ea-8388-15b4ae938b79.png)
+
