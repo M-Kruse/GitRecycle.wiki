@@ -9,3 +9,8 @@ Successful test with celery
 Got a successful recycle within a couple hours of starting it after getting everything working
 
 ![image](https://user-images.githubusercontent.com/46699116/79949707-ce214080-842a-11ea-8269-15f8cc1c62e6.png)
+
+Let it run for 12 hours overnight and got a dozen hits off the keyword "deep". Nothing looks all that interesting/sensitive and a couple of them were just re-named projects.
+
+![image](https://user-images.githubusercontent.com/46699116/80516224-01d2fd80-8938-11ea-8cb5-c3871761b74b.png)
+
