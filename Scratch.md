@@ -24,3 +24,8 @@ Used a larger set of keyword and let it run for 12 hours. I think all of these r
 ![image](https://user-images.githubusercontent.com/46699116/80993564-21629e00-8df0-11ea-801c-9d5f6c747a7c.png)
 
 ![image](https://user-images.githubusercontent.com/46699116/80993347-c630ab80-8def-11ea-92b7-ecefa48c0994.png)
+
+Celery
+
+![image](https://user-images.githubusercontent.com/46699116/80993765-7f8f8100-8df0-11ea-8ebc-067254784631.png)
+
