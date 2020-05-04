@@ -20,6 +20,6 @@ Couple more hits
 
 Used a larger set of keyword and let it run for 12 hours. I think all of these repos are uninteresting though.
 
-![image](https://user-images.githubusercontent.com/46699116/80993347-c630ab80-8def-11ea-92b7-ecefa48c0994.png)
+![image](https://user-images.githubusercontent.com/46699116/80993506-0728c000-8df0-11ea-9ca1-9f08dc0d1c95.png)
 
 ![image](https://user-images.githubusercontent.com/46699116/80993347-c630ab80-8def-11ea-92b7-ecefa48c0994.png)
